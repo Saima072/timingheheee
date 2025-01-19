@@ -1,0 +1,83 @@
+html,
+body {
+  margin: 0; /* Remove default margin */
+  padding: 0; /* Remove default padding */
+  height: 100%; /* Full height */
+  width: 100%; /* Full width */
+  overflow-x: hidden; /* Disable horizontal scroll */
+  overflow-y: hidden; /* Enable vertical scroll if needed */
+}
+
+/* Full screen container */
+.container {
+  width: 100vw; /* Full width of the viewport */
+  height: 100vh; /* Full height of the viewport */
+  display: flex; /* Flexbox for centering content */
+  flex-direction: column;
+  justify-content: center; /* Center content vertically */
+  align-items: center; /* Center content horizontally */
+  text-align: center;
+  overflow: hidden; /* Prevent overflow inside container */
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.container {
+  text-align: center;
+  min-height: 100vh;
+  transition: background-color 0.5s;
+}
+
+.button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #ff5722;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: white;
+  color: #ff5722;
+  border: 1px solid #ff5722;
+  border-radius: 5px;
+}
+
+a:hover {
+  color: #ff5722 !important;
+  background-color: white;
+}
+
+p.time {
+  font-size: '50px' !important;
+  color: '#2f2648' !important;
+}
