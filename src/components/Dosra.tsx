@@ -25,17 +25,16 @@ const Dosra: React.FC = () => {
 
     const interval = setInterval(changeColor, 500);
 
-    if (audioRef.current) {
-      audioRef.current
+    const audio = audioRef.current;
+    if (audio) {
+      audio
         .play()
         .catch((err) => console.error('Audio failed to play:', err));
     }
 
     return () => {
       clearInterval(interval);
-      if (audioRef.current) {
-        audioRef.current.pause();
-      }
+      audio?.pause();
     };
   }, []);
 
@@ -48,7 +47,7 @@ const Dosra: React.FC = () => {
         </Link>
       </div>
       <audio ref={audioRef} loop>
-        <source src="./assets/cheer.mp3" type="audio/mpeg" />
+        <source src="/assets/cheer.mp3" type="audio/mpeg" />
         Your browser does not support the audio element.
       </audio>
     </div>
